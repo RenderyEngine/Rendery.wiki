@@ -2,7 +2,7 @@
 
 __Camera system__:
 
-* [ ] Orthographic camera
+* [x] Orthographic camera
 
 __Node scripts__:
 
